@@ -1,0 +1,253 @@
+/* Team Component Styles */
+.team-container {
+  min-height: 100vh;
+  background-color: var(--background-primary);
+  padding: 2rem 0;
+}
+
+.team-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.team-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.team-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.team-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.team-member-card {
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid var(--border-primary);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.team-member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.team-member-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  border: 4px solid var(--primary-yellow);
+  display: block;
+}
+
+.team-member-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.team-member-role {
+  font-size: 1rem;
+  color: var(--primary-yellow);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.team-member-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.team-member-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.team-stat {
+  background-color: var(--background-primary);
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-primary);
+}
+
+.team-stat-value {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--primary-yellow);
+  display: block;
+}
+
+.team-stat-label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.team-member-contact {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.team-contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-yellow);
+  color: #000;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.team-contact-link:hover {
+  background-color: var(--primary-yellow-light);
+  transform: translateY(-2px);
+}
+
+.team-roles-section {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.team-roles-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+}
+
+.team-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.team-role-card {
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--border-primary);
+  text-align: center;
+}
+
+.team-role-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-yellow);
+}
+
+.team-role-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.team-role-description {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.team-join-section {
+  margin-top: 4rem;
+  background-color: var(--background-secondary);
+  border-radius: 12px;
+  padding: 3rem;
+  border: 1px solid var(--border-primary);
+  text-align: center;
+}
+
+.team-join-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.team-join-description {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.team-join-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: var(--primary-yellow);
+  color: #000;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.team-join-button:hover {
+  background-color: var(--primary-yellow-light);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .team-title {
+    font-size: 2rem;
+  }
+  
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .team-member-card {
+    padding: 1.5rem;
+  }
+  
+  .team-member-avatar {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1rem;
+  }
+  
+  .team-member-stats {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  
+  .team-roles-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .team-join-section {
+    padding: 2rem;
+  }
+}
